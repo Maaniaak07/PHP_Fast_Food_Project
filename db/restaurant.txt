@@ -1,0 +1,32 @@
+CREATE DATABASE IF NOT EXISTS restaurant
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_general_ci;
+
+USE restaurant;
+
+CREATE TABLE `users` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `nombre` VARCHAR(50) NOT NULL,
+  `apellido` VARCHAR(50) NOT NULL,
+  `email` VARCHAR(80) NOT NULL,
+  `clave` VARCHAR(255) NOT NULL,
+  `perfil` INT(1) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+INSERT INTO `users` (`id`, `nombre`, `apellido`, `email`, `clave`, `perfil`) VALUES
+(6, 'Cristiano', 'Ronaldo', 'cristiano@gmail.com', '$2y$10$03mYS3lVrxnBIJ37ThoJe.4WpuefqfREVPc7w259sjwOX5gFmPyrq', 2),
+(7, 'Piero', 'Saboya', 'piero@gmail.com', '$2y$10$ZRwSFCALyVcxA6UwIuu5aOzBgsiXuOWPwMfFSU5rsrHcmws.tfBI6', 2),
+(8, 'Augusto', 'Bicerra', 'augusto@gmail.com', '$2y$10$fnIiRJkD3aZrph2tQba0DOWoSiFoIHHTlROrlsr1VOLY6/jZJbDtq', 1),
+(9, 'Maria', 'Serna', 'maria@gmail.com', '$2y$10$7nO8JaWuBaGx3ARvb1MIs.vBrCp/1noqVAE6twP6NKr.2OQvi3nVe', 1),
+(10, 'Valeria', 'Richetti', 'valeria@gmail.com', '$2y$10$MCcwRQBqm.9ym3fuC7c7/uyCMViH.z5550cb4TfPVuuxoqB3YywiO', 1),
+(11, 'Carlitos', 'Montoya', 'carlitos@gmail.com', '$2y$10$DiBoTbJHO/QucMMGPYlGbeu01E0KzFE55kV6J.DpyG/ceFzkcscKC', 2),
+(12, 'Jose', 'Garcia', 'jose@gmail.com', '$2y$10$g7Ad8JNWq.wUhwU7CnR5/.Cp59chtaVQKH0/HDbWwEZDNE9FCcYuO', 2),
+(14, 'Josue', 'Castillo', 'josuethepro7000@gmail.com', '$2y$10$Et.okAFjnzuNkHugsWYhKes6KsCCTrbBQ531nYtixgsCT9JUH2sUO', 1),
+(16, 'Piero', 'Maldini', 'piero.jesua.123@gmail.com', '$2y$10$EbmMHSEnPE5Nkwf9hvvimO.uePm7w.fqLvVoLsp5SbqYwSptVG5NC', 1);
+
+COMMIT;
+
+
+Tabla dishes
+id, nombre, descripcion, precio, descuento, fotoplato
